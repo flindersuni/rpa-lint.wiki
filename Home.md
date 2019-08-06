@@ -6,6 +6,10 @@ We use [UiPath][uipath] to develop and manage our automations.
 
 This app, developed using [Node.js][nodejs], uses static analysis techniques to check the [XAML][xaml] code and project settings against our agreed rules.
 
+## Suggesting new rules
+
+If you'd like to suggest a new rule, please [create a new issue][issue] to let us know.
+
 ## List of applied workflow rules
 
 The rules that are applied by the app at the workflow level are outlined below. Unless otherwise stated all rules report an error condition.
@@ -53,6 +57,7 @@ The rules that are applied by the app at a project level are outlined below. Unl
 If the app is invoked with the `--dep-check` option the list project dependencies will be analysed. The metadata for each dependency will be retrieved from the official NuGet repository. Any specified dependency version that does not match the latest version will be reported as an error.
 
 [flinders]: https://www.flinders.edu.au/
+[issue]: /flindersuni/rpa-lint/issues
 [nodejs]: https://nodejs.org/
 [uipath]: https://www.uipath.com/
 [xaml]: https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language
