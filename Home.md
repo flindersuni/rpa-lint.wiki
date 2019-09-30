@@ -30,6 +30,10 @@ A workflow that is contained in a flowchart must have annotation. It is expected
 
 A workflow that is contained in a sequence must have annotation. For the same reasons that apply to main flowcharts.
 
+### No arguments or variables with the same name
+
+Argument and variable names are case insensitive in UiPath projects. Therefore it is possible to have an argument and a variable with the same name. If this happens unexpected behaviour is likely.
+
 ### Public workflows must have annotations
 
 Workflows that are part of a library project and exposed publicly must have annotation. This annotation will appear as a tool tip when an RPA developer hovers over the activity in UiPath Studio. 
